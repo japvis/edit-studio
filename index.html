@@ -1124,6 +1124,7 @@
       // رابط تحميل ملف التثبيت (.pkg) للماك (من GitHub Releases أو Cloudflare R2 أو "./Edit-Studio-Mac-Installer.pkg" لو أقل من 25 ميجا)
       macDownloadUrl: "",
       youtubeDemoId: "",
+      promoVideoUrl: "edit-studio-promo.mp4",
       whatsappNumber: "",
       supportEmail: "", // يتحط هنا إيميل دعم حقيقي بعد شراء الدومين
       waitlistEmail: "", // مؤقت: إيميل يستقبل تسجيلات الانتظار (mailto) لحد ربط Tally
@@ -1818,7 +1819,14 @@
 
     document.getElementById("openDemoBtn").addEventListener("click", () => {
       const isAr = currentLang === "ar";
-      if (SITE_CONFIG.youtubeDemoId) {
+      if (SITE_CONFIG.promoVideoUrl) {
+        openModal({
+          title: isAr ? "العرض التوضيحي — Edit Studio" : "Edit Studio — Official Demo",
+          body: "",
+          extraHtml: `<div class="aspect-video rounded-xl overflow-hidden border border-white/10 bg-black"><video class="w-full h-full" src="${SITE_CONFIG.promoVideoUrl}" controls autoplay playsinline preload="metadata"></video></div>`,
+          secondaryLabel: isAr ? "إغلاق" : "Close"
+        });
+      } else if (SITE_CONFIG.youtubeDemoId) {
         openModal({
           title: isAr ? "العرض التوضيحي — Edit Studio" : "Edit Studio — Official Demo",
           body: "",
