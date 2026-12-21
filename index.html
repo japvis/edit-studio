@@ -11,6 +11,10 @@
   <meta property="og:description" content="54 visual tools in 4 studios: Edit &amp; Motion, Motion &amp; Text, Retouch &amp; Audio, Templates &amp; Tools. Built for macOS, Windows coming soon." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://es-650.pages.dev/" />
+  <meta property="og:url" content="https://es-650.pages.dev/" />
+  <meta property="og:image" content="https://es-650.pages.dev/og.jpg" />
+  <meta name="twitter:image" content="https://es-650.pages.dev/og.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1121,7 +1125,9 @@
       macDownloadUrl: "",
       youtubeDemoId: "",
       whatsappNumber: "",
-      supportEmail: "support@editstudio.app"
+      supportEmail: "", // يتحط هنا إيميل دعم حقيقي بعد شراء الدومين
+      waitlistEmail: "", // مؤقت: إيميل يستقبل تسجيلات الانتظار (mailto) لحد ربط Tally
+      tallyFormId: "" // رقم نموذج Tally بعد إنشاء الحساب
     };
 
     const I18N = {
@@ -1751,6 +1757,7 @@
       if (primaryLabel && primaryHref) {
         pLink.textContent = primaryLabel;
         pLink.href = primaryHref;
+        pLink.onclick = () => { if (primaryHref.startsWith("#")) closeModal(); };
         pLink.classList.remove("hidden");
       } else {
         pLink.classList.add("hidden");
@@ -1773,12 +1780,13 @@
           return;
         }
         openModal({
-          title: isAr ? "بوابة الاشتراك جاهزة للربط (Polar / Gumroad)" : "Checkout Ready to Connect (Polar / Gumroad)",
+          title: isAr ? "الاشتراك يفتح قريبًا جدًا" : "Subscriptions open very soon",
           body: isAr
-            ? "الزر جاهز تماماً للربط المباشر مع رابط الدفع من Polar.sh أو Gumroad أو Paddle. بمجرد ما تضيف الرابط في SITE_CONFIG في ملف index.html، هيحوّل العميل فوراً لصفحة الدفع ويستلم مفتاح التفعيل والبرنامج تلقائياً."
-            : "This button is wired for Polar.sh, Gumroad, or Paddle checkout. Paste your product checkout URL into SITE_CONFIG in index.html to launch live instant license delivery.",
-          extraHtml: `<div class="p-3 rounded-xl bg-[#121216] border border-white/10 font-mono-code text-xs text-[#9999FF]" dir="ltr">SITE_CONFIG.checkout.${key} = "https://..."</div>`,
-          secondaryLabel: isAr ? "حسناً، فهمت" : "Got it"
+            ? "Edit Studio في مرحلة التجهيز النهائي للإطلاق. سجّل اهتمامك تحت وهنبعت لك رابط التجربة والاشتراك أول ما يفتح — من غير سبام، رسالة واحدة بس."
+            : "Edit Studio is in final launch preparation. Register your interest below and we will send you the trial and subscription link the moment it opens — no spam, one message only.",
+          secondaryLabel: isAr ? "إغلاق" : "Close",
+          primaryLabel: isAr ? "سجّل اهتمامك" : "Register interest",
+          primaryHref: "#pricing"
         });
       });
     });
@@ -1797,12 +1805,13 @@
         showToast(isAr ? "جاري بدء تحميل Edit Studio للماك..." : "Starting Edit Studio macOS download...");
       } else {
         openModal({
-          title: isAr ? "زر تحميل البلاجن للماك جاهز (.pkg)" : "macOS Installer Download Ready (.pkg)",
+          title: isAr ? "التحميل يفتح قريبًا جدًا" : "Download opens very soon",
           body: isAr
-            ? "ارفع ملف Edit-Studio-Mac-Installer.pkg مجاناً على GitHub Releases أو Cloudflare R2 (أو حطه جنب index.html لو حجمه أقل من 25 ميجا)، وضع الرابط في SITE_CONFIG.macDownloadUrl ليبدأ التحميل فوراً."
-            : "Host your Edit-Studio-Mac-Installer.pkg for free on GitHub Releases or Cloudflare R2 (or drop it next to index.html if under 25 MB), then paste the URL into SITE_CONFIG.macDownloadUrl.",
-          extraHtml: `<div class="p-3 rounded-xl bg-[#121216] border border-white/10 font-mono-code text-xs text-[#9999FF]" dir="ltr">SITE_CONFIG.macDownloadUrl = "https://..."</div>`,
-          secondaryLabel: isAr ? "حسناً، فهمت" : "Got it"
+            ? "نسخة macOS في مرحلة التجهيز النهائي. سجّل اهتمامك تحت وهنبعت لك رابط التحميل والتجربة أول ما يفتح — من غير سبام، رسالة واحدة بس."
+            : "The macOS build is in final preparation. Register your interest below and we will send you the download and trial link the moment it opens — no spam, one message only.",
+          secondaryLabel: isAr ? "إغلاق" : "Close",
+          primaryLabel: isAr ? "سجّل اهتمامك" : "Register interest",
+          primaryHref: "#pricing"
         });
       }
     });
@@ -1818,12 +1827,13 @@
         });
       } else {
         openModal({
-          title: isAr ? "مكان فيديو الديمو جاهز (YouTube)" : "Demo Video Slot Ready (YouTube)",
+          title: isAr ? "فيديو العرض قريبًا" : "Demo video coming soon",
           body: isAr
-            ? "بمجرد ما ترفع الفيديو الدعائي على يوتيوب، حط الـ Video ID في SITE_CONFIG.youtubeDemoId وهيتفتح هنا مباشرة بمشغل YouTube خالي من التتبع (youtube-nocookie)."
-            : "Once you upload your promo video to YouTube, paste its Video ID into SITE_CONFIG.youtubeDemoId and it will stream right here via privacy-enhanced youtube-nocookie embed.",
-          extraHtml: `<div class="p-3 rounded-xl bg-[#121216] border border-white/10 font-mono-code text-xs text-[#9999FF]" dir="ltr">SITE_CONFIG.youtubeDemoId = "YOUR_VIDEO_ID"</div>`,
-          secondaryLabel: isAr ? "إغلاق" : "Close"
+            ? "بنجهّز فيديو عرض كامل لـ Edit Studio. لحد ما يطلع، جرّب العروض التفاعلية اللي في الصفحة دي — محرر المنحنيات والتلوين والكابشنز شغالين لايف قدامك."
+            : "We are preparing a full Edit Studio demo video. Until it lands, try the live interactive demos on this page — the curve editor, color grade and captions all run live in front of you.",
+          secondaryLabel: isAr ? "إغلاق" : "Close",
+          primaryLabel: isAr ? "سجّل اهتمامك" : "Register interest",
+          primaryHref: "#pricing"
         });
       }
     });
@@ -1831,14 +1841,19 @@
     document.getElementById("contactFooterBtn").addEventListener("click", () => {
       const isAr = currentLang === "ar";
       const waHref = SITE_CONFIG.whatsappNumber ? `https://wa.me/${encodeURIComponent(SITE_CONFIG.whatsappNumber)}` : "";
+      const hasEmail = Boolean(SITE_CONFIG.supportEmail);
       openModal({
         title: isAr ? "تواصل مع فريق Edit Studio" : "Contact Edit Studio",
-        body: isAr
-          ? `للدعم الفني أو تراخيص الشركات والاستوديوهات، تواصل معنا على الإيميل: ${SITE_CONFIG.supportEmail}`
-          : `For technical support or studio licensing, reach out via email: ${SITE_CONFIG.supportEmail}`,
+        body: hasEmail
+          ? (isAr
+            ? `للدعم الفني أو تراخيص الشركات والاستوديوهات، تواصل معنا على الإيميل: ${SITE_CONFIG.supportEmail}`
+            : `For technical support or studio licensing, reach out via email: ${SITE_CONFIG.supportEmail}`)
+          : (isAr
+            ? "الدعم الفني يفتح مع الإطلاق. سجّل اهتمامك تحت وهنوصلك أول ما يفتح، وهنرد على أي استفسار تراخيص للشركات والاستوديوهات."
+            : "Support opens at launch. Register your interest below and we will reach you the moment it opens, including studio licensing inquiries."),
         secondaryLabel: isAr ? "إغلاق" : "Close",
-        primaryLabel: waHref ? (isAr ? "تواصل واتساب" : "Chat on WhatsApp") : "",
-        primaryHref: waHref
+        primaryLabel: waHref ? (isAr ? "تواصل واتساب" : "Chat on WhatsApp") : (hasEmail ? "" : (isAr ? "سجّل اهتمامك" : "Register interest")),
+        primaryHref: waHref || (hasEmail ? "" : "#pricing")
       });
     });
 
@@ -1847,12 +1862,18 @@
       const input = document.getElementById("winEmailInput");
       const email = input.value.trim();
       if (!email || !email.includes("@")) return;
-      input.value = "";
-      showToast(
-        currentLang === "ar"
-          ? `تم تسجيل (${email}) في قائمة انتظار Windows بنجاح!`
-          : `Registered (${email}) for Windows Early Access!`
-      );
+      const isAr = currentLang === "ar";
+      if (SITE_CONFIG.tallyFormId) {
+        window.open(`https://tally.so/r/${encodeURIComponent(SITE_CONFIG.tallyFormId)}?email=${encodeURIComponent(email)}`, "_blank", "noopener,noreferrer");
+        showToast(isAr ? "هنكمل تسجيلك في صفحة قائمة الانتظار — خطوة واحدة وتخلص." : "Complete your registration on the waitlist page — one step and you are in.");
+        return;
+      }
+      if (SITE_CONFIG.waitlistEmail) {
+        window.location.href = `mailto:${SITE_CONFIG.waitlistEmail}?subject=${encodeURIComponent("Edit Studio — Windows waitlist")}&body=${encodeURIComponent(`Please register me for Windows early access: ${email}`)}`;
+        showToast(isAr ? "هيتفتح برنامج الإيميل عندك — ابعت الرسالة وهيوصلك إشعار الإطلاق." : "Your mail app will open — send the message and you will get the launch notice.");
+        return;
+      }
+      showToast(isAr ? "قائمة الانتظار بتفتح قريبًا جدًا — لسه ما سجلناش إيميلك، تابع الموقع." : "The waitlist opens very soon — your email is not registered yet, please check back.");
     });
 
     document.querySelectorAll(".faq-toggle").forEach(btn => {
