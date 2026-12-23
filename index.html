@@ -20,6 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js" defer></script>
 
   <script type="application/ld+json">
   {
@@ -864,7 +865,7 @@
             سعر واحد شامل كل الـ 54 أداة
           </h2>
           <p class="pr-text-sec text-sm sm:text-base" data-i18n="price_sub">
-            اختر الدفع الشهري أو السنوي ووفّر شهرين مجاناً — مفتاح تفعيل فوري وتحديثات مستمرة.
+            ابدأ بتجربة مجانية 7 أيام كاملة — 16 أداة مجانية دائماً و38 أداة Pro باشتراك شهري أو سنوي مع ضمان استرداد 30 يوم.
           </p>
         </div>
 
@@ -877,21 +878,24 @@
                 <span class="font-mono-code text-[11px] px-2 py-0.5 rounded pr-elevated pr-text-sec" data-i18n="plan_flex">مرن — إلغاء بأي وقت</span>
               </div>
               <p class="text-xs pr-text-muted mb-6" data-i18n="plan_monthly_desc">دفع شهري مرن بدون التزام سنوي، شامل جميع الأدوات والتحديثات.</p>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/12 border border-emerald-500/35 text-xs font-bold mb-4" style="color:var(--pr-audio)" data-i18n="trial_badge">
+                ✓ تجربة مجانية 7 أيام (بدون خصم قبل انتهاء التجربة)
+              </div>
               <div class="flex items-baseline gap-1.5 mb-2" dir="ltr">
                 <span class="text-4xl font-black pr-text font-mono-code">$12</span>
                 <span class="text-sm pr-text-muted" data-i18n="per_month_monthly">/ شهر</span>
               </div>
-              <div class="text-xs pr-text-muted mb-6" data-i18n="billed_monthly_note">يُجدد شهرياً بـ $12</div>
+              <div class="text-xs pr-text-muted mb-6" data-i18n="billed_monthly_note">تجربة مجانية 7 أيام ثم يُجدد شهرياً بـ $12</div>
               <ul class="space-y-3 text-sm pr-text-sec mb-8">
-                <li class="flex items-center gap-2.5"><span style="color:var(--pr-audio)">✓</span><span data-i18n="p_f1">جميع الـ 54 أداة بصرية كاملة</span></li>
+                <li class="flex items-center gap-2.5"><span style="color:var(--pr-audio)">✓</span><span data-i18n="p_f1">جميع الـ 54 أداة كاملة (16 مجانية + 38 Pro) — حتى جهازين</span></li>
                 <li class="flex items-center gap-2.5"><span style="color:var(--pr-audio)">✓</span><span data-i18n="p_f2">Local Whisper بدون حد وقت (بودكاست 4 ساعات+)</span></li>
                 <li class="flex items-center gap-2.5"><span style="color:var(--pr-audio)">✓</span><span data-i18n="p_f3">20 مولد .mov شفاف + 24 منحنى حركة</span></li>
                 <li class="flex items-center gap-2.5"><span style="color:var(--pr-audio)">✓</span><span data-i18n="p_f4">دعم Adobe Premiere Pro &amp; After Effects على macOS</span></li>
-                <li class="flex items-center gap-2.5"><span style="color:var(--pr-audio)">✓</span><span data-i18n="p_f5">تحديثات مجانية طوال فترة الاشتراك</span></li>
+                <li class="flex items-center gap-2.5"><span style="color:var(--pr-audio)">✓</span><span data-i18n="p_f5">ضمان استرداد 30 يوم + تحديثات مستمرة</span></li>
               </ul>
             </div>
             <button type="button" data-plan="monthly" class="checkout-btn w-full py-3.5 rounded-xl pr-btn-ghost font-extrabold text-sm" data-i18n="plan_cta_monthly">
-              اشترك شهرياً — $12
+              ابدأ تجربة 7 أيام مجاناً — $12/شهر
             </button>
           </div>
 
@@ -906,22 +910,39 @@
                 <span class="font-mono-code text-[11px] px-2 py-0.5 rounded bg-emerald-500/15 font-bold" style="color:var(--pr-audio)">SAVE $24</span>
               </div>
               <p class="text-xs pr-text-muted mb-6" data-i18n="plan_annual_desc">توفير 24 دولار سنوياً مع أولوية الدعم والحصول المبكر على نسخة Windows.</p>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/12 border border-emerald-500/35 text-xs font-bold mb-4" style="color:var(--pr-audio)" data-i18n="trial_badge">
+                ✓ تجربة مجانية 7 أيام (بدون خصم قبل انتهاء التجربة)
+              </div>
               <div class="flex items-baseline gap-1.5 mb-2" dir="ltr">
                 <span class="text-4xl font-black pr-text font-mono-code">$10</span>
                 <span class="text-sm pr-text-muted" data-i18n="per_month_annual">/ شهر</span>
               </div>
-              <div class="text-xs font-bold mb-6" style="color:var(--pr-violet)" data-i18n="billed_annual_note">تُدفع $120 سنوياً (بدلاً من $144)</div>
+              <div class="text-xs font-bold mb-6" style="color:var(--pr-violet)" data-i18n="billed_annual_note">تجربة مجانية 7 أيام ثم تُدفع $120 سنوياً (بدلاً من $144)</div>
               <ul class="space-y-3 text-sm pr-text mb-8">
-                <li class="flex items-center gap-2.5"><span style="color:var(--pr-blue)">✓</span><span data-i18n="p_f1">جميع الـ 54 أداة بصرية كاملة</span></li>
+                <li class="flex items-center gap-2.5"><span style="color:var(--pr-blue)">✓</span><span data-i18n="p_f1">جميع الـ 54 أداة كاملة (16 مجانية + 38 Pro) — حتى جهازين</span></li>
                 <li class="flex items-center gap-2.5"><span style="color:var(--pr-blue)">✓</span><span data-i18n="p2_f2">وصول مبكر ومجاني لنسخة Windows فور إطلاقها</span></li>
-                <li class="flex items-center gap-2.5"><span style="color:var(--pr-blue)">✓</span><span data-i18n="p2_f3">رخصة استخدام تجاري كاملة للإعلانات والدراما</span></li>
+                <li class="flex items-center gap-2.5"><span style="color:var(--pr-blue)">✓</span><span data-i18n="p2_f3">رخصة استخدام تجاري كاملة + ضمان استرداد 30 يوم</span></li>
                 <li class="flex items-center gap-2.5"><span style="color:var(--pr-blue)">✓</span><span data-i18n="p2_f4">دعم فني مباشر وأولوية طلب أدوات جديدة</span></li>
                 <li class="flex items-center gap-2.5"><span style="color:var(--pr-blue)">✓</span><span data-i18n="p2_f5">تثبيت سريع بملف .pkg رسمي لـ macOS</span></li>
               </ul>
             </div>
             <button type="button" data-plan="annual" class="checkout-btn w-full py-3.5 rounded-xl pr-btn-primary font-extrabold text-sm" data-i18n="plan_cta_annual">
-              اشترك سنوياً — $120 ($10/شهر)
+              ابدأ تجربة 7 أيام مجاناً — $120/سنة
             </button>
+          </div>
+        </div>
+
+        <!-- Paddle Merchant of Record & Legal Compliance Bar -->
+        <div class="reveal-scene mt-6 max-w-4xl mx-auto text-center text-xs pr-text-muted space-y-2">
+          <p data-i18n="paddle_mor_note">
+            تتم عمليات الدفع والفواتير والضرائب بأمان عبر <strong>Paddle</strong> (Merchant of Record). جميع الاشتراكات تشمل تجربة مجانية 7 أيام وضمان استرداد لمدة 30 يوم.
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-4">
+            <a href="legal.html#terms" class="underline hover:text-[#2680EB] transition" data-i18n="footer_terms">شروط الخدمة</a>
+            <span>•</span>
+            <a href="legal.html#privacy" class="underline hover:text-[#2680EB] transition" data-i18n="footer_privacy">سياسة الخصوصية</a>
+            <span>•</span>
+            <a href="legal.html#refund" class="underline hover:text-[#2680EB] transition" data-i18n="footer_refund">سياسة الاسترداد (30 يوم)</a>
           </div>
         </div>
 
@@ -962,7 +983,7 @@
           <div class="pr-panel rounded-2xl p-5">
             <div class="font-mono-code text-xs font-bold mb-2" style="color:var(--pr-violet)">03 • PCI-DSS CHECKOUT</div>
             <h3 class="text-base font-extrabold pr-text mb-1.5" data-i18n="sec3_t">دفع آمن وترخيص فوري</h3>
-            <p class="text-xs pr-text-muted leading-relaxed" data-i18n="sec3_d">عمليات الدفع بتتم عبر بوابة مشفرة ومعتمدة عالمياً (Polar / Gumroad / Paddle) بدون تخزين أي بيانات بطاقات هنا.</p>
+            <p class="text-xs pr-text-muted leading-relaxed" data-i18n="sec3_d">عمليات الدفع والفواتير والضرائب بتتم بأمان عبر بوابة Paddle المعتمدة عالمياً (Merchant of Record) بدون تخزين أي بيانات بطاقات هنا.</p>
           </div>
         </div>
 
@@ -1005,7 +1026,17 @@
                 <span class="faq-icon font-mono-code text-lg transition-transform" style="color:var(--pr-violet)">+</span>
               </button>
               <div class="faq-answer hidden px-5 pb-4 text-sm pr-text-muted leading-relaxed" data-i18n="faq4_a">
-                نعم بكل سهولة من رابط إدارة الاشتراك اللي بيوصلك على الإيميل بدون أي التزامات أو رسوم خفية.
+                نعم بكل سهولة من رابط إدارة الاشتراك عبر Paddle اللي بيوصلك على الإيميل بدون أي التزامات أو رسوم خفية.
+              </div>
+            </div>
+
+            <div class="pr-panel rounded-xl overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-5 py-4 flex items-center justify-between text-start font-bold text-sm sm:text-base pr-text hover:bg-[#9999FF]/5 transition">
+                <span data-i18n="faq5_q">هل يوجد تجربة مجانية وضمان استرداد للأموال؟</span>
+                <span class="faq-icon font-mono-code text-lg transition-transform" style="color:var(--pr-violet)">+</span>
+              </button>
+              <div class="faq-answer hidden px-5 pb-4 text-sm pr-text-muted leading-relaxed" data-i18n="faq5_a">
+                نعم! كل اشتراك يبدأ بتجربة مجانية كاملة لمدة 7 أيام، وبعدها يشملك ضمان استرداد كامل لمدة 30 يوماً عبر Paddle بدون تعقيد. راجع <a href="legal.html#refund" class="underline text-[#2680EB]">سياسة الاسترداد (30 يوم)</a>.
               </div>
             </div>
           </div>
@@ -1059,8 +1090,11 @@
         <span>•</span>
         <span data-i18n="footer_rights">جميع الحقوق محفوظة © Edit Studio</span>
       </div>
-      <div class="flex items-center gap-4">
-        <button id="contactFooterBtn" type="button" class="hover:text-[#2680EB] transition" data-i18n="footer_contact">تواصل معنا (واتساب / إيميل)</button>
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+        <a href="legal.html#terms" class="hover:text-[#2680EB] transition" data-i18n="footer_terms">شروط الخدمة</a>
+        <a href="legal.html#privacy" class="hover:text-[#2680EB] transition" data-i18n="footer_privacy">سياسة الخصوصية</a>
+        <a href="legal.html#refund" class="hover:text-[#2680EB] transition" data-i18n="footer_refund">سياسة الاسترداد (30 يوم)</a>
+        <button id="contactFooterBtn" type="button" class="hover:text-[#2680EB] transition" data-i18n="footer_contact">تواصل معنا</button>
         <a href="#pricing" class="hover:text-[#2680EB] transition" data-i18n="nav_pricing">الاشتراكات</a>
         <a href="#hero" class="hover:text-[#2680EB] transition font-mono-code">↑ TOP</a>
       </div>
@@ -1116,19 +1150,29 @@
        SITE CONFIGURATION — عدّل روابطك وأسعارك هنا في ثواني بدون تعديل باقي الكود
        ========================================================================= */
     const SITE_CONFIG = {
-      // روابط الدفع (Polar.sh أو Gumroad أو Paddle)
-      checkout: {
-        monthlyUrl: "", // رابط الاشتراك الشهري ($12/شهر)
-        annualUrl:  ""  // رابط الاشتراك السنوي ($120/سنة = $10/شهر)
+      // إعدادات Paddle Billing (Live) — معرفات المنتج والأسعار الفعلية
+      paddle: {
+        environment: "live", // "live" أو "sandbox"
+        clientToken: "PADDLE_CLIENT_SIDE_TOKEN_PLACEHOLDER", // ضع Client-side Token من Paddle > Developer tools > Authentication
+        productId: "pro_01maje0bjnbd19j86t0chxb3vr",
+        prices: {
+          monthly: "pri_01maje1qzvtp6w34wxxfmh6wqk", // $12 USD/month + 7-day free trial
+          annual:  "pri_01maje2q1md11ypczsyp8mkv9q"  // $120 USD/year + 7-day free trial
+        },
+        // اختياري: روابط Paddle Hosted Payment Link (تُستخدم تلقائياً إذا وُضعت)
+        hostedLinks: {
+          monthlyUrl: "PADDLE_MONTHLY_PAYMENT_LINK_PLACEHOLDER",
+          annualUrl:  "PADDLE_ANNUAL_PAYMENT_LINK_PLACEHOLDER"
+        }
       },
-      // رابط تحميل ملف التثبيت (.pkg) للماك (من GitHub Releases أو Cloudflare R2 أو "./Edit-Studio-Mac-Installer.pkg" لو أقل من 25 ميجا)
-      macDownloadUrl: "",
+      // رابط تحميل ملف التثبيت (.pkg) للماك
+      macDownloadUrl: "MAC_INSTALLER_URL_PLACEHOLDER",
       youtubeDemoId: "",
       promoVideoUrl: "edit-studio-promo.mp4",
       whatsappNumber: "",
-      supportEmail: "", // يتحط هنا إيميل دعم حقيقي بعد شراء الدومين
-      waitlistEmail: "", // مؤقت: إيميل يستقبل تسجيلات الانتظار (mailto) لحد ربط Tally
-      tallyFormId: "" // رقم نموذج Tally بعد إنشاء الحساب
+      supportEmail: "[SUPPORT_EMAIL_PLACEHOLDER]", // استبدله بإيميل الدعم الحقيقي قبل النشر
+      waitlistEmail: "",
+      tallyFormId: ""
     };
 
     const I18N = {
@@ -1207,30 +1251,32 @@
         safe_toggle: "إخفاء/إظهار الحدود الآمنة",
         safe_center: "منطقة النص الآمنة — Edit Studio",
         price_title: "سعر واحد شامل كل الـ 54 أداة",
-        price_sub: "اختر الدفع الشهري أو السنوي ووفّر شهرين مجاناً — مفتاح تفعيل فوري وتحديثات مستمرة.",
+        price_sub: "ابدأ بتجربة مجانية 7 أيام كاملة — 16 أداة مجانية دائماً و38 أداة Pro باشتراك شهري أو سنوي مع ضمان استرداد 30 يوم.",
+        trial_badge: "✓ تجربة مجانية 7 أيام (بدون خصم قبل انتهاء التجربة)",
         plan_monthly_name: "الاشتراك الشهري",
         plan_flex: "مرن — إلغاء بأي وقت",
         plan_monthly_desc: "دفع شهري مرن بدون التزام سنوي، شامل جميع الأدوات والتحديثات.",
-        billed_monthly_note: "يُجدد شهرياً بـ $12",
+        billed_monthly_note: "تجربة مجانية 7 أيام ثم يُجدد شهرياً بـ $12",
         plan_annual_name: "الاشتراك السنوي",
         plan_annual_desc: "توفير 24 دولار سنوياً مع أولوية الدعم والحصول المبكر على نسخة Windows.",
-        billed_annual_note: "تُدفع $120 سنوياً (بدلاً من $144)",
+        billed_annual_note: "تجربة مجانية 7 أيام ثم تُدفع $120 سنوياً (بدلاً من $144)",
         most_popular: "الأوفر — شهرين مجاناً",
         per_month_annual: "/ شهر",
         per_month_monthly: "/ شهر",
-        plan_cta_monthly: "اشترك شهرياً — $12",
-        plan_cta_annual: "اشترك سنوياً — $120 ($10/شهر)",
-        p_f1: "جميع الـ 54 أداة بصرية كاملة",
+        plan_cta_monthly: "ابدأ تجربة 7 أيام مجاناً — $12/شهر",
+        plan_cta_annual: "ابدأ تجربة 7 أيام مجاناً — $120/سنة",
+        p_f1: "جميع الـ 54 أداة كاملة (16 مجانية + 38 Pro) — حتى جهازين",
         p_f2: "Local Whisper بدون حد وقت (بودكاست 4 ساعات+)",
         p_f3: "20 مولد .mov شفاف + 24 منحنى حركة",
         p_f4: "دعم Adobe Premiere Pro & After Effects على macOS",
-        p_f5: "تحديثات مجانية طوال فترة الاشتراك",
-        p2_f1: "كل مميزات باقة المونتير + تفعيل حتى 3 أجهزة",
+        p_f5: "ضمان استرداد 30 يوم + تحديثات مستمرة",
+        p2_f1: "تفعيل على جهازين — 16 أداة مجانية + 38 أداة Pro",
         p2_f2: "وصول مبكر ومجاني لنسخة Windows فور إطلاقها",
-        p2_f3: "رخصة استخدام تجاري كاملة للإعلانات والدراما",
+        p2_f3: "رخصة استخدام تجاري كاملة + ضمان استرداد 30 يوم",
         p2_f4: "دعم فني مباشر وأولوية طلب أدوات جديدة",
         p2_f5: "تثبيت سريع بملف .pkg رسمي لـ macOS",
-        plan_cta: "اشترك الآن — تفعيل فوري",
+        paddle_mor_note: "تتم عمليات الدفع والفواتير والضرائب بأمان عبر <strong>Paddle</strong> (Merchant of Record). جميع الاشتراكات تشمل تجربة مجانية 7 أيام وضمان استرداد لمدة 30 يوم.",
+        plan_cta: "ابدأ التجربة المجانية الآن",
         win_tag: "قريباً على Windows",
         win_title: "شغال على Windows؟ سجّل عشان تاخد إشعار الإطلاق وخصم مبكر",
         win_desc: "النسخة الحالية مصممة ومختبرة بالكامل لـ macOS، ونسخة Windows في مرحلة التجهيز النهائي.",
@@ -1240,18 +1286,23 @@
         sec2_t: "حماية موقع بمستوى مؤسسي",
         sec2_d: "معمارية Static بدون قواعد بيانات أو ثغرات سيرفر، مع تشفير SSL كامل وحماية DDoS/WAF من Cloudflare.",
         sec3_t: "دفع آمن وترخيص فوري",
-        sec3_d: "عمليات الدفع بتتم عبر بوابة مشفرة ومعتمدة عالمياً (Polar / Gumroad / Paddle) بدون تخزين أي بيانات بطاقات هنا.",
+        sec3_d: "عمليات الدفع والفواتير والضرائب بتتم بأمان عبر بوابة Paddle المعتمدة عالمياً (Merchant of Record) بدون تخزين أي بيانات بطاقات هنا.",
         faq_title: "الأسئلة الشائعة",
         faq1_q: "ما هي برامج وإصدارات Adobe المدعومة؟",
         faq1_a: "يعمل Edit Studio بشكل عام مع برنامج Adobe Premiere Pro وAfter Effects على نظام macOS (معالجات Apple Silicon وIntel)، وجارٍ تجهيز نسخة Windows قريباً.",
         faq2_q: "هل كابشنز Whisper تحتاج إنترنت أو اشتراك إضافي؟",
         faq2_a: "لا تماماً! محرك Whisper يعمل 100% محلياً على جهازك بدون أي رسوم API أو حد للوقت، وتقدر تعمل كابشنز لحلقات بودكاست تصل لـ 4 ساعات وتصدرها .SRT أو ProRes 4444.",
         faq3_q: "كيف يتم التثبيت والتفعيل بعد الاشتراك؟",
-        faq3_a: "فور إتمام الاشتراك بيوصلك رابط تحميل ملف التثبيت الرسمي (.pkg) لنظام Mac مع مفتاح التفعيل الخاص بك على الإيميل، وبضغطتين بتلاقي لوحة Edit Studio جاهزة جوه Adobe Premiere Pro.",
+        faq3_a: "فور إتمام الاشتراك عبر Paddle بيوصلك رابط تحميل ملف التثبيت الرسمي (.pkg) لنظام Mac مع مفتاح الترخيص الخاص بك (لجهازين، يفتح الـ 38 أداة Pro بجانب الـ 16 أداة المجانية) على الإيميل.",
         faq4_q: "هل يمكنني إلغاء الاشتراك في أي وقت؟",
-        faq4_a: "نعم بكل سهولة من رابط إدارة الاشتراك اللي بيوصلك على الإيميل بدون أي التزامات أو رسوم خفية.",
+        faq4_a: "نعم بكل سهولة من رابط إدارة الاشتراك عبر Paddle اللي بيوصلك على الإيميل بدون أي التزامات أو رسوم خفية.",
+        faq5_q: "هل يوجد تجربة مجانية وضمان استرداد للأموال؟",
+        faq5_a: 'نعم! كل اشتراك يبدأ بتجربة مجانية كاملة لمدة 7 أيام، وبعدها يشملك ضمان استرداد كامل لمدة 30 يوماً عبر Paddle بدون تعقيد. راجع <a href="legal.html#refund" class="underline text-[#2680EB]">سياسة الاسترداد (30 يوم)</a>.',
         footer_rights: "جميع الحقوق محفوظة © Edit Studio",
-        footer_contact: "تواصل معنا (واتساب / إيميل)"
+        footer_terms: "شروط الخدمة",
+        footer_privacy: "سياسة الخصوصية",
+        footer_refund: "سياسة الاسترداد (30 يوم)",
+        footer_contact: "تواصل معنا"
       },
       en: {
         brand_sub: "Adobe Premiere Pro & After Effects",
@@ -1328,30 +1379,32 @@
         safe_toggle: "Toggle Safe Guides",
         safe_center: "Safe Text Area — Edit Studio",
         price_title: "One Simple Price. All 54 Tools.",
-        price_sub: "Choose monthly flexibility or save 2 months free with annual billing—instant license key delivery.",
+        price_sub: "Start with a full 7-day free trial — 16 Free tools forever + 38 Pro tools via Monthly or Annual subscription, backed by our 30-day refund guarantee.",
+        trial_badge: "✓ 7-day free trial (not charged until trial ends)",
         plan_monthly_name: "Monthly Plan",
         plan_flex: "Cancel anytime",
         plan_monthly_desc: "Flexible month-to-month access with all 54 tools and continuous updates included.",
-        billed_monthly_note: "Billed $12 every month",
+        billed_monthly_note: "7-day free trial, then $12/month",
         plan_annual_name: "Annual Plan",
         plan_annual_desc: "Save $24/year with priority support and free early access to the Windows release.",
-        billed_annual_note: "Billed $120/year (just $10/mo)",
+        billed_annual_note: "7-day free trial, then $120/year ($10/mo)",
         most_popular: "Best Value — 2 Months Free",
         per_month_annual: "/ month",
         per_month_monthly: "/ month",
-        plan_cta_monthly: "Subscribe Monthly — $12",
-        plan_cta_annual: "Subscribe Annually — $120 ($10/mo)",
-        p_f1: "All 54 visual tools unlocked",
+        plan_cta_monthly: "Start 7-Day Free Trial — $12/mo",
+        plan_cta_annual: "Start 7-Day Free Trial — $120/yr",
+        p_f1: "All 54 tools (16 Free + 38 Pro) — up to 2 devices",
         p_f2: "Unlimited Local Whisper (4h+ podcasts)",
         p_f3: "20 transparent .mov generators + 24 motion curves",
         p_f4: "Adobe Premiere Pro & After Effects on macOS",
-        p_f5: "All updates included while subscribed",
-        p2_f1: "Everything in Creator + up to 3 devices",
+        p_f5: "30-day money-back guarantee + all updates",
+        p2_f1: "Up to 2 devices — 16 Free + 38 Pro tools",
         p2_f2: "Free early access to Windows build on launch",
-        p2_f3: "Full commercial broadcast & agency license",
+        p2_f3: "Full commercial license + 30-day refund policy",
         p2_f4: "Priority support & feature request queue",
         p2_f5: "Signed one-click macOS .pkg installer",
-        plan_cta: "Subscribe — Instant Key",
+        paddle_mor_note: "Payments, invoicing, and global sales tax/VAT are securely handled by <strong>Paddle</strong> as our Merchant of Record. Every plan includes a 7-day free trial and 30-day refund policy.",
+        plan_cta: "Start 7-Day Free Trial",
         win_tag: "Coming Soon on Windows",
         win_title: "Editing on Windows? Join the Early Access List",
         win_desc: "Edit Studio is live and battle-tested on macOS today. Windows support is in final testing—get notified first.",
@@ -1361,18 +1414,23 @@
         sec2_t: "Cloudflare Edge Hardened",
         sec2_d: "Zero-backend static architecture with zero database attack surface, full SSL, and Cloudflare DDoS/WAF.",
         sec3_t: "PCI-DSS Secure Checkout",
-        sec3_d: "All payments & license keys are handled securely off-site via PCI-DSS certified Merchant of Record checkout (Polar / Gumroad / Paddle).",
+        sec3_d: "All payments, invoicing, and tax compliance are handled securely by Paddle as our Merchant of Record — zero card data stored here.",
         faq_title: "Frequently Asked Questions",
         faq1_q: "Which Adobe apps and OS are supported?",
         faq1_a: "Edit Studio works broadly across Adobe Premiere Pro and After Effects on macOS (Apple Silicon & Intel). Windows support is coming soon.",
         faq2_q: "Does Local Whisper require internet or extra API fees?",
         faq2_a: "No! Whisper runs 100% locally on your Mac with zero API costs and no 5-minute cap—ideal for 2–4 hour podcasts with .SRT and ProRes 4444 export.",
         faq3_q: "How do installation and activation work?",
-        faq3_a: "Right after checkout you receive the official macOS .pkg installer and your unique license key by email. Two clicks and Edit Studio appears inside Adobe Premiere Pro.",
+        faq3_a: "Right after Paddle checkout you receive the official macOS .pkg installer and your unique license key (up to 2 devices, unlocking all 38 Pro tools alongside the 16 Free tools) by email.",
         faq4_q: "Can I cancel my subscription anytime?",
-        faq4_a: "Yes—manage or cancel anytime in one click from your emailed billing portal link, with zero hidden fees.",
+        faq4_a: "Yes—manage or cancel anytime in one click from your Paddle billing portal link, with zero hidden fees.",
+        faq5_q: "Is there a free trial and refund policy?",
+        faq5_a: 'Yes! Every subscription starts with a full 7-day free trial, followed by a 30-day money-back guarantee handled through Paddle. See our <a href="legal.html#refund" class="underline text-[#2680EB]">30-Day Refund Policy</a>.',
         footer_rights: "All rights reserved © Edit Studio",
-        footer_contact: "Contact (WhatsApp / Email)"
+        footer_terms: "Terms of Service",
+        footer_privacy: "Privacy Policy",
+        footer_refund: "30-Day Refund Policy",
+        footer_contact: "Contact Us"
       }
     };
 
@@ -1770,33 +1828,68 @@
     document.getElementById("modalSecondaryBtn").addEventListener("click", closeModal);
     modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
 
+    let paddleInitialized = false;
+    function ensurePaddleInit() {
+      const cfg = SITE_CONFIG.paddle;
+      if (paddleInitialized) return true;
+      if (!window.Paddle || !cfg.clientToken || cfg.clientToken.includes("PLACEHOLDER")) return false;
+      try {
+        if (cfg.environment === "sandbox") {
+          window.Paddle.Environment.set("sandbox");
+        }
+        window.Paddle.Initialize({ token: cfg.clientToken });
+        paddleInitialized = true;
+        return true;
+      } catch (err) {
+        console.error("Paddle init error:", err);
+        return false;
+      }
+    }
+
     document.querySelectorAll(".checkout-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         const plan = btn.dataset.plan; // monthly | annual
-        const key = plan === "annual" ? "annualUrl" : "monthlyUrl";
-        const url = SITE_CONFIG.checkout[key];
         const isAr = currentLang === "ar";
-        if (url && url.startsWith("https://")) {
-          window.open(url, "_blank", "noopener,noreferrer");
+        const priceId = plan === "annual" ? SITE_CONFIG.paddle.prices.annual : SITE_CONFIG.paddle.prices.monthly;
+        const linkKey = plan === "annual" ? "annualUrl" : "monthlyUrl";
+        const hostedUrl = SITE_CONFIG.paddle.hostedLinks[linkKey];
+
+        // 1. Primary: Paddle.js Overlay Checkout using live Price IDs
+        if (ensurePaddleInit() && priceId && !priceId.includes("PLACEHOLDER")) {
+          window.Paddle.Checkout.open({
+            items: [{ priceId, quantity: 1 }],
+            settings: {
+              displayMode: "overlay",
+              theme: currentTheme === "light" ? "light" : "dark",
+              locale: isAr ? "ar" : "en"
+            }
+          });
           return;
         }
+
+        // 2. Fallback: Paddle Hosted Payment Link if configured
+        if (hostedUrl && hostedUrl.startsWith("https://") && !hostedUrl.includes("PLACEHOLDER")) {
+          window.open(hostedUrl, "_blank", "noopener,noreferrer");
+          return;
+        }
+
+        // 3. Pending Client-Side Token notice
         openModal({
-          title: isAr ? "الاشتراك يفتح قريبًا جدًا" : "Subscriptions open very soon",
+          title: isAr ? "جاري استكمال تفعيل بوابة Paddle" : "Paddle Checkout Activation in Progress",
           body: isAr
-            ? "Edit Studio في مرحلة التجهيز النهائي للإطلاق. سجّل اهتمامك تحت وهنبعت لك رابط التجربة والاشتراك أول ما يفتح — من غير سبام، رسالة واحدة بس."
-            : "Edit Studio is in final launch preparation. Register your interest below and we will send you the trial and subscription link the moment it opens — no spam, one message only.",
-          secondaryLabel: isAr ? "إغلاق" : "Close",
-          primaryLabel: isAr ? "سجّل اهتمامك" : "Register interest",
-          primaryHref: "#pricing"
+            ? `تم ربط باقة ${plan === "annual" ? "Edit Studio Pro السنوية ($120/سنة + تجربة 7 أيام)" : "Edit Studio Pro الشهرية ($12/شهر + تجربة 7 أيام)"} بمعرف السعر (${priceId}). يتبقى فقط إضافة Paddle Client-Side Token بعد اعتماد الحساب لتفعيل نافذة الدفع المباشرة.`
+            : `${plan === "annual" ? "Edit Studio Pro Annual ($120/yr + 7-day trial)" : "Edit Studio Pro Monthly ($12/mo + 7-day trial)"} is wired to Paddle Price ID (${priceId}). Add your Paddle Client-Side Token after account approval to open live checkout.`,
+          secondaryLabel: isAr ? "إغلاق" : "Close"
         });
       });
     });
 
     document.getElementById("downloadMacBtn").addEventListener("click", () => {
       const isAr = currentLang === "ar";
-      if (SITE_CONFIG.macDownloadUrl) {
+      const dl = SITE_CONFIG.macDownloadUrl;
+      if (dl && !dl.includes("PLACEHOLDER")) {
         const a = document.createElement("a");
-        a.href = SITE_CONFIG.macDownloadUrl;
+        a.href = dl;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
         a.download = "";
@@ -1806,12 +1899,12 @@
         showToast(isAr ? "جاري بدء تحميل Edit Studio للماك..." : "Starting Edit Studio macOS download...");
       } else {
         openModal({
-          title: isAr ? "التحميل يفتح قريبًا جدًا" : "Download opens very soon",
+          title: isAr ? "تحميل Edit Studio لنظام macOS (.pkg)" : "Download Edit Studio for macOS (.pkg)",
           body: isAr
-            ? "نسخة macOS في مرحلة التجهيز النهائي. سجّل اهتمامك تحت وهنبعت لك رابط التحميل والتجربة أول ما يفتح — من غير سبام، رسالة واحدة بس."
-            : "The macOS build is in final preparation. Register your interest below and we will send you the download and trial link the moment it opens — no spam, one message only.",
+            ? "رابط التحميل المباشر لملف التثبيت (.pkg) جاهز للربط في SITE_CONFIG.macDownloadUrl. يمكنك البدء بالاشتراك وتجربة 7 أيام مجاناً لاستلام رابط المثبت ومفتاح التفعيل فور الإطلاق."
+            : "The direct macOS (.pkg) installer link is ready to be set in SITE_CONFIG.macDownloadUrl. Start a 7-day free trial to receive the installer and your license key.",
           secondaryLabel: isAr ? "إغلاق" : "Close",
-          primaryLabel: isAr ? "سجّل اهتمامك" : "Register interest",
+          primaryLabel: isAr ? "الأسعار والتجربة المجانية" : "View Pricing & Free Trial",
           primaryHref: "#pricing"
         });
       }
@@ -1849,19 +1942,17 @@
     document.getElementById("contactFooterBtn").addEventListener("click", () => {
       const isAr = currentLang === "ar";
       const waHref = SITE_CONFIG.whatsappNumber ? `https://wa.me/${encodeURIComponent(SITE_CONFIG.whatsappNumber)}` : "";
-      const hasEmail = Boolean(SITE_CONFIG.supportEmail);
+      const email = SITE_CONFIG.supportEmail || "[SUPPORT_EMAIL_PLACEHOLDER]";
+      const isRealEmail = email.includes("@") && !email.includes("PLACEHOLDER");
       openModal({
         title: isAr ? "تواصل مع فريق Edit Studio" : "Contact Edit Studio",
-        body: hasEmail
-          ? (isAr
-            ? `للدعم الفني أو تراخيص الشركات والاستوديوهات، تواصل معنا على الإيميل: ${SITE_CONFIG.supportEmail}`
-            : `For technical support or studio licensing, reach out via email: ${SITE_CONFIG.supportEmail}`)
-          : (isAr
-            ? "الدعم الفني يفتح مع الإطلاق. سجّل اهتمامك تحت وهنوصلك أول ما يفتح، وهنرد على أي استفسار تراخيص للشركات والاستوديوهات."
-            : "Support opens at launch. Register your interest below and we will reach you the moment it opens, including studio licensing inquiries."),
+        body: isAr
+          ? `للدعم الفني أو الاسترداد أو تراخيص الاستوديوهات، تواصل معنا عبر البريد الإلكتروني: ${email}`
+          : `For technical support, 30-day refunds, or studio licensing, email us at: ${email}`,
+        extraHtml: `<div class="p-3 rounded-xl pr-inset font-mono-code text-xs text-center select-all pr-text" dir="ltr">${email}</div>`,
         secondaryLabel: isAr ? "إغلاق" : "Close",
-        primaryLabel: waHref ? (isAr ? "تواصل واتساب" : "Chat on WhatsApp") : (hasEmail ? "" : (isAr ? "سجّل اهتمامك" : "Register interest")),
-        primaryHref: waHref || (hasEmail ? "" : "#pricing")
+        primaryLabel: waHref ? (isAr ? "تواصل واتساب" : "Chat on WhatsApp") : (isRealEmail ? (isAr ? "إرسال إيميل" : "Send Email") : ""),
+        primaryHref: waHref || (isRealEmail ? `mailto:${email}` : "")
       });
     });
 
