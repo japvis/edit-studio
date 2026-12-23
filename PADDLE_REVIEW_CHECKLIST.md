@@ -1,24 +1,22 @@
-# Edit Studio — Paddle-Ready Website Package (Review Before Publish)
+# Edit Studio — Paddle-Ready Website Package (v2 Verified)
 
-## What Was Updated
+## Summary of Changes
 1. **`index.html`**
-   - Added Paddle.js v2 (`https://cdn.paddle.com/paddle/v2/paddle.js`).
-   - Wired Monthly ($12/mo, 7-day trial) and Annual ($120/yr, 7-day trial) buttons to Paddle Live Price IDs:
+   - Wired Paddle.js v2 (`https://cdn.paddle.com/paddle/v2/paddle.js`) with Paddle Live Product & Price IDs:
      - Product ID: `pro_01maje0bjnbd19j86t0chxb3vr`
-     - Monthly Price ID: `pri_01maje1qzvtp6w34wxxfmh6wqk`
-     - Annual Price ID: `pri_01maje2q1md11ypczsyp8mkv9q`
-   - Added clear **7-day free trial** badges, **2 devices** & **16 Free / 38 Pro** tool details, and **30-day refund guarantee** notes on Pricing & FAQ (AR + EN).
-   - Removed all mentions of `Polar` and `Gumroad` (Paddle only as Merchant of Record).
-   - Added footer links to `legal.html#terms`, `legal.html#privacy`, and `legal.html#refund`.
-   - Replaced "Support opens at launch" modal with `[SUPPORT_EMAIL_PLACEHOLDER]`.
+     - Monthly Price ID ($12/mo + 7-day free trial): `pri_01maje1qzvtp6w34wxxfmh6wqk`
+     - Annual Price ID ($120/yr + 7-day free trial): `pri_01maje2q1md11ypczsyp8mkv9q`
+   - Updated Hero, Pricing, FAQ, and Download sections for full **macOS (.pkg)** and **Windows (.exe)** availability side by side.
+   - Updated all refund text to **14-day money-back guarantee** (AR & EN) and Paddle only as Merchant of Record.
+   - Linked `legal.html#terms`, `legal.html#privacy`, and `legal.html#refund` in the footer and pricing bar.
 2. **`legal.html`**
-   - New bilingual (AR/EN, Dark/Light) legal page with **Terms of Service**, **Privacy Policy**, and **30-Day Refund Policy**, explicitly naming **Paddle** as Merchant of Record.
+   - Complete bilingual (AR/EN, Dark/Light) Terms of Service, Privacy Policy, and 14-Day Refund Policy naming Paddle as Merchant of Record.
 3. **`_headers`**
-   - Updated `Content-Security-Policy` and `Permissions-Policy` to allow `cdn.paddle.com`, `*.paddle.com`, and `payment` for Paddle Checkout.
+   - Updated CSP and Permissions-Policy to allow Paddle.js and Paddle Checkout.
 4. **`sitemap.xml`**
    - Added `https://es-650.pages.dev/legal.html`.
 
-## Placeholders to Replace Before Publishing to `japvis/es` (`main`)
-- `[SUPPORT_EMAIL_PLACEHOLDER]` in `index.html` and `legal.html` → your real support email.
-- `PADDLE_CLIENT_SIDE_TOKEN_PLACEHOLDER` in `index.html` (`SITE_CONFIG.paddle.clientToken`) → Paddle Live Client-side Token (`Paddle > Developer tools > Authentication`).
-- Optional: `MAC_INSTALLER_URL_PLACEHOLDER` in `index.html` (`SITE_CONFIG.macDownloadUrl`) → your `.pkg` download URL.
+## Placeholders to Fill Before Final Launch
+- `[SUPPORT_EMAIL_PLACEHOLDER]` in `index.html` and `legal.html`
+- `PADDLE_CLIENT_SIDE_TOKEN_PLACEHOLDER` in `index.html` (`SITE_CONFIG.paddle.clientToken`)
+- `MAC_INSTALLER_URL_PLACEHOLDER` & `WINDOWS_INSTALLER_URL_PLACEHOLDER` in `index.html`
