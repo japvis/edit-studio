@@ -17,6 +17,6 @@
    - Added `https://es-650.pages.dev/legal.html`.
 
 ## Placeholders to Fill Before Final Launch
-- `[SUPPORT_EMAIL_PLACEHOLDER]` in `index.html` and `legal.html`
-- `PADDLE_CLIENT_SIDE_TOKEN_PLACEHOLDER` in `index.html` (`SITE_CONFIG.paddle.clientToken`)
+- `Alsaeedahmuluk@gmail.com` in `index.html` and `legal.html`
+- `live_758f88c1ecf6b7bce864ff4fc95` in `index.html` (`SITE_CONFIG.paddle.clientToken`)
 - `MAC_INSTALLER_URL_PLACEHOLDER` & `WINDOWS_INSTALLER_URL_PLACEHOLDER` in `index.html`

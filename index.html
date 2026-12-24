@@ -1142,7 +1142,7 @@
       // إعدادات Paddle Billing (Live) — معرفات المنتج والأسعار الفعلية
       paddle: {
         environment: "live", // "live" أو "sandbox"
-        clientToken: "PADDLE_CLIENT_SIDE_TOKEN_PLACEHOLDER", // ضع Client-side Token من Paddle > Developer tools > Authentication
+        clientToken: "live_758f88c1ecf6b7bce864ff4fc95", // ضع Client-side Token من Paddle > Developer tools > Authentication
         productId: "pro_01maje0bjnbd19j86t0chxb3vr",
         prices: {
           monthly: "pri_01maje1qzvtp6w34wxxfmh6wqk", // $12 USD/month + 7-day free trial
@@ -1160,7 +1160,7 @@
       youtubeDemoId: "",
       promoVideoUrl: "edit-studio-promo.mp4",
       whatsappNumber: "",
-      supportEmail: "[SUPPORT_EMAIL_PLACEHOLDER]" // استبدله بإيميل الدعم الحقيقي قبل النشر
+      supportEmail: "Alsaeedahmuluk@gmail.com" // استبدله بإيميل الدعم الحقيقي قبل النشر
     };
 
     const I18N = {
@@ -1929,7 +1929,7 @@
     document.getElementById("contactFooterBtn").addEventListener("click", () => {
       const isAr = currentLang === "ar";
       const waHref = SITE_CONFIG.whatsappNumber ? `https://wa.me/${encodeURIComponent(SITE_CONFIG.whatsappNumber)}` : "";
-      const email = SITE_CONFIG.supportEmail || "[SUPPORT_EMAIL_PLACEHOLDER]";
+      const email = SITE_CONFIG.supportEmail || "Alsaeedahmuluk@gmail.com";
       const isRealEmail = email.includes("@") && !email.includes("PLACEHOLDER");
       openModal({
         title: isAr ? "تواصل مع فريق Edit Studio" : "Contact Edit Studio",
