@@ -1083,6 +1083,10 @@
         <a href="legal.html#terms" class="hover:text-[#2680EB] transition" data-i18n="footer_terms">شروط الخدمة</a>
         <a href="legal.html#privacy" class="hover:text-[#2680EB] transition" data-i18n="footer_privacy">سياسة الخصوصية</a>
         <a href="legal.html#refund" class="hover:text-[#2680EB] transition" data-i18n="footer_refund">سياسة الاسترداد (14 يوم)</a>
+        <a href="https://www.tiktok.com/@edit.studio92" target="_blank" rel="noopener noreferrer" aria-label="Edit Studio on TikTok (@edit.studio92)" class="inline-flex items-center gap-1.5 hover:text-[#2680EB] transition">
+          <svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          <span dir="ltr">@edit.studio92</span>
+        </a>
         <button id="contactFooterBtn" type="button" class="hover:text-[#2680EB] transition" data-i18n="footer_contact">تواصل معنا</button>
         <a href="#pricing" class="hover:text-[#2680EB] transition" data-i18n="nav_pricing">الاشتراكات</a>
         <a href="#hero" class="hover:text-[#2680EB] transition font-mono-code">↑ TOP</a>
@@ -1160,7 +1164,8 @@
       youtubeDemoId: "",
       promoVideoUrl: "edit-studio-promo.mp4",
       whatsappNumber: "",
-      supportEmail: "Alsaeedahmuluk@gmail.com" // استبدله بإيميل الدعم الحقيقي قبل النشر
+      supportEmail: "Alsaeedahmuluk@gmail.com",
+      tiktokUrl: "https://www.tiktok.com/@edit.studio92"
     };
 
     const I18N = {
@@ -1936,7 +1941,7 @@
         body: isAr
           ? `للدعم الفني أو الاسترداد أو تراخيص الاستوديوهات، تواصل معنا عبر البريد الإلكتروني: ${email}`
           : `For technical support, 14-day refunds, or studio licensing, email us at: ${email}`,
-        extraHtml: `<div class="p-3 rounded-xl pr-inset font-mono-code text-xs text-center select-all pr-text" dir="ltr">${email}</div>`,
+        extraHtml: `<div class="space-y-2.5"><div class="p-3 rounded-xl pr-inset font-mono-code text-xs text-center select-all pr-text" dir="ltr">${email}</div><a href="${SITE_CONFIG.tiktokUrl}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl pr-btn-ghost text-xs font-bold hover:text-[#2680EB] transition"><svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg><span dir="ltr">TikTok: @edit.studio92</span></a></div>`,
         secondaryLabel: isAr ? "إغلاق" : "Close",
         primaryLabel: waHref ? (isAr ? "تواصل واتساب" : "Chat on WhatsApp") : (isRealEmail ? (isAr ? "إرسال إيميل" : "Send Email") : ""),
         primaryHref: waHref || (isRealEmail ? `mailto:${email}` : "")
