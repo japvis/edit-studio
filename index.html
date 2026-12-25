@@ -1974,14 +1974,26 @@
     });
 
     (function init() {
-      let savedLang = "ar";
+      let savedLang = null;
       let savedTheme = "dark";
       try {
-        savedLang = localStorage.getItem("es_lang") || "ar";
+        savedLang = localStorage.getItem("es_lang");
         savedTheme = localStorage.getItem("es_theme") || "dark";
       } catch (_) {}
       applyTheme(savedTheme);
-      applyLanguage(savedLang === "en" ? "en" : "ar");
+      if (savedLang === "ar" || savedLang === "en") {
+        applyLanguage(savedLang);
+      } else {
+        const browserArabic = (navigator.language || "").toLowerCase().startsWith("ar");
+        applyLanguage(browserArabic ? "ar" : "en");
+        fetch("/cdn-cgi/trace").then(r => r.text()).then(t => {
+          const m = t.match(/^loc=([A-Z]{2})$/m);
+          if (!m) return;
+          const arabCountries = ["EG","SA","AE","KW","QA","BH","OM","JO","LB","SY","IQ","YE","PS","LY","TN","DZ","MA","SD","MR","SO","DJ","KM"];
+          const countryLang = arabCountries.includes(m[1]) ? "ar" : "en";
+          if (countryLang !== currentLang) applyLanguage(countryLang);
+        }).catch(() => {});
+      }
       playCurve("smooth");
       onScrollFrame();
     })();
