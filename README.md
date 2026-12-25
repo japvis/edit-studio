@@ -3,7 +3,7 @@
 **Edit Studio** is a professional editing plugin that lives inside Adobe Premiere Pro: 54 tools in one panel, built for editors who want speed without leaving the timeline.
 
 🌐 **Website:** https://es-650.pages.dev/
-⬇️ **Download:** [macOS (.pkg)](https://github.com/japvis/es/releases/download/v1.0.0/EditStudio-1.0.0.pkg) · [Windows (.exe)](https://github.com/japvis/es/releases/download/v1.0.0/EditStudio-Setup-1.0.0.exe)
+⬇️ **Download:** [macOS (.pkg)](https://github.com/japvis/edit-studio/releases/download/v1.0.0/EditStudio-1.0.0.pkg) · [Windows (.exe)](https://github.com/japvis/edit-studio/releases/download/v1.0.0/EditStudio-Setup-1.0.0.exe)
 
 ## Try it free
 
